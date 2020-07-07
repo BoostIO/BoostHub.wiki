@@ -6,7 +6,7 @@
 5. When you click the send button (Mail icon) and email will be sent to the entered email address with a link.
 6. You can delete invites by pressing the [x] on the invite list. Unaccepted invites will become invalid when deleted.
 
-- Warning: If you are subscribed and already have reached your member limit you need to increase your subscription seat count before you can invite. Please see How To: Manage Billing
+- Warning: If you are subscribed and already have reached your member limit you need to increase your subscription seat count before you can invite. Please see [How To: Manage Billing](https://github.com/BoostIO/BoostHub/wiki/How-To:-Manage-Billing)
 
 ![invite]()
 
