@@ -10,5 +10,32 @@
 - Folders and Documents in the Workspace section are shared with your team
 
 ## All keys
-*Single Key Shortcuts are only applicable outside of inputtable elements ( input textarea select )
-![key list]()
+*Single Key Shortcuts are only applicable outside of inputtable elements ( input, textarea, select )
+
+|Key|Festure|
+|--|--|
+|*All Pages*||
+|⌘ + H|Open the CheatSheet|
+|⌘ + P|Search|
+|,|User settings|
+|I|Invite members|
+|N|Create a document|
+|F|Create a Folder|
+|S|Switch Team|
+|*Navigation*||
+|↑|in a sidebar: previous element|
+|↓|in a sidebar: next element|
+|→|in the sidebar: unfold a folder|
+|←|in the sidebar: fold a folder|
+|⌘ + Shift + ←|When a sidebar is present: focus the first element of it|
+|⌘ + Shift + →|When a sidebar is present: focus the first element of the side content|
+|*Folder Page*||
+|B|Bookmark|
+|⌘ + Shift + Delete|Delete|
+|*Doc Page*||
+|B|Bookmark|
+|⌘ + Shift + Delete|Delete|
+|⌘ + M|Toggle View Mode|
+|⌘ + Shift + E|Change to edit Mode|
+|⌘ + Shift + S|Change to split Mode|
+|⌘ + Shift + P|Change to preview Mode|
