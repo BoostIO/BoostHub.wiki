@@ -4,11 +4,11 @@ Custom block feature lets you extend your markdown content extremely easily and 
 
 Click New Button in Blocks page
 
-![New button in custom block list page]()
+![New button in custom block list page](https://github.com/BoostIO/BoostHub/blob/master/resources/wiki/how-to-use-custom-blocks/new-block-1.png)
 
 Create a custom block
 
-![New custom block page]()
+![New custom block page](https://github.com/BoostIO/BoostHub/blob/master/resources/wiki/how-to-use-custom-blocks/new-block-2.png)
 
 ## Name
 
@@ -34,7 +34,7 @@ const MyBlock = ({ data }) => {
 
 MyBlock.fetchData = async () => {
   const response = await fetch(...)
-	const data = await response.json()
+  const data = await response.json()
   
   return data
 }
@@ -42,7 +42,7 @@ MyBlock.fetchData = async () => {
 export default MyBlock
 ```
 
-## Services
+## Integrations
 
 With this, you can integrate 3rd party app with a custom block very easily. Once you select 3rd party integration, Boost Hub will provide their client instance. So you can use their api directly without fetching and storing an access token manually. For now, we only support GitHub. Once you select GitHub integration, `github` prop will be available in the default react component and `fetchData` method.
 
@@ -54,24 +54,23 @@ const MyBlock = ({ github, data }) => {
   const issues = data
   
   const createIssue = useCallback(async () => {
-  	const response = await github.issues.create(...)
-		...              
+    const response = await github.issues.create(...)
+    ...              
   }, [github])
   
   return (
     <div>
       <ul>{issues.map(...)}</ul>
       <button onClick={createIssue}>Create</button>
-		</div>
+    </div>
   )
 }
 
 MyBlock.fetchData = async ({ github }) => {
   const { data } = await github.issues.listForRepo({
-	  owner: 'BoostIO',
+    owner: 'BoostIO',
     repo: 'BoostNote.next',
-    state:'closed',
-    labels: ['bug 🐛']
+    state: 'open',
   });
   return data
 }
@@ -81,10 +80,11 @@ export default MyBlock
 
 # Use a block
 
-![Custom block usage in markdown]()
+![Custom block usage in markdown](https://github.com/BoostIO/BoostHub/blob/master/resources/wiki/how-to-use-custom-blocks/use-block-1.png)
+
 All custom blocks are available in any documents by inserting its name like this, `<CustomBlockName/>`. 
 
-![Custom block select modal]()
+![Custom block select modal](https://github.com/BoostIO/BoostHub/blob/master/resources/wiki/how-to-use-custom-blocks/use-block-2.png)
 
 If you don't remember the name, you can click `Blocks` on right top of your screen. Then it will show a list of custom blocks available in your workspace. Once you click `select` button of a custom block in the list, Boost Hub will insert the block to markdown content.
 
