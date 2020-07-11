@@ -15,8 +15,8 @@
 |Key|Festure|
 |--|--|
 |*All Pages*||
-|⌘ + H|Open the CheatSheet|
-|⌘ + P|Search|
+|⌘ / Ctrl + H|Open the CheatSheet|
+|⌘ / Ctrl + P|Search|
 |,|User settings|
 |I|Invite members|
 |N|Create a document|
@@ -27,15 +27,15 @@
 |↓|in a sidebar: next element|
 |→|in the sidebar: unfold a folder|
 |←|in the sidebar: fold a folder|
-|⌘ + Shift + ←|When a sidebar is present: focus the first element of it|
-|⌘ + Shift + →|When a sidebar is present: focus the first element of the side content|
+|⌘ / Ctrl + Shift + ←|When a sidebar is present: focus the first element of it|
+|⌘ / Ctrl + Shift + →|When a sidebar is present: focus the first element of the side content|
 |*Folder Page*||
 |B|Bookmark|
-|⌘ + Shift + Delete|Delete|
+|⌘ / Ctrl + Shift + Delete|Delete|
 |*Doc Page*||
 |B|Bookmark|
-|⌘ + Shift + Delete|Delete|
-|⌘ + M|Toggle View Mode|
-|⌘ + Shift + E|Change to edit Mode|
-|⌘ + Shift + S|Change to split Mode|
-|⌘ + Shift + P|Change to preview Mode|
+|⌘ / Ctrl + Shift + Delete|Delete|
+|⌘ / Ctrl + M|Toggle View Mode|
+|⌘ / Ctrl + Shift + E|Change to edit Mode|
+|⌘ / Ctrl + Shift + S|Change to split Mode|
+|⌘ / Ctrl + Shift + P|Change to preview Mode|
