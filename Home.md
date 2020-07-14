@@ -1,5 +1,7 @@
 Welcome to the BoostHub FAQ!
 
+[![play](https://user-images.githubusercontent.com/8602615/87409889-90365180-c600-11ea-91d0-b5a0e943fab2.png)](https://docs.google.com/presentation/d/e/2PACX-1vTXPf0PLDQs8e6sLpyyQ43r59RIc-X_ez7YzgW4nKH-klWfhcAaJQkhOwS8W0WbgpiqspV3Gvbx_78S/pub?start=false&loop=false&delayms=3000)
+
 ### Frequently asked questions
 - [How to report a bug](https://github.com/BoostIO/BoostHub/wiki/How-To:-Reporting-a-Bug)
 - [How to request a feature](https://github.com/BoostIO/BoostHub/wiki/How-To:-Request-a-Feature)
