@@ -15,7 +15,6 @@
 |Key|Festure|
 |--|--|
 |*All Pages*||
-|⌘ / Ctrl + H|Open the CheatSheet|
 |⌘ / Ctrl + P|Search|
 |,|User settings|
 |I|Invite members|
